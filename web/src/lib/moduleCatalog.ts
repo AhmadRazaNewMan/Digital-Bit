@@ -30,7 +30,7 @@ export const MODULE_CATALOG: ModuleMeta[] = [
     id: "backend",
     label: "Backend",
     tagline: "Production-grade endpoints and failure handling",
-    hue: 65,
+    hue: 324,
   },
   {
     id: "system-design",
