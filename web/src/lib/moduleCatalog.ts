@@ -17,8 +17,8 @@ export const MODULE_CATALOG: ModuleMeta[] = [
   {
     id: "frontend-basics",
     label: "Frontend foundations",
-    tagline: "Readable interfaces with resilient UX",
-    hue: 257,
+    tagline: "UI structure, accessibility, and rendering speed",
+    hue: 196,
   },
   {
     id: "javascript-typescript",
