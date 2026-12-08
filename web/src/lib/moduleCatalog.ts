@@ -36,7 +36,7 @@ export const MODULE_CATALOG: ModuleMeta[] = [
     id: "system-design",
     label: "System design",
     tagline: "Scale, tradeoffs, and architecture judgement",
-    hue: 33,
+    hue: 292,
   },
   {
     id: "devops",
