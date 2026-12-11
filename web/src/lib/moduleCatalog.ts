@@ -41,8 +41,8 @@ export const MODULE_CATALOG: ModuleMeta[] = [
   {
     id: "devops",
     label: "DevOps",
-    tagline: "CI/CD discipline and operational excellence",
-    hue: 100,
+    tagline: "Build, release, observe, and recover confidently",
+    hue: 39,
   },
   {
     id: "dbms",
