@@ -12,7 +12,7 @@ export const MODULE_CATALOG: ModuleMeta[] = [
     id: "dsa-algorithms",
     label: "DSA & algorithms",
     tagline: "Complexity, patterns, interview readiness",
-    hue: 148,
+    hue: 87,
   },
   {
     id: "frontend-basics",
