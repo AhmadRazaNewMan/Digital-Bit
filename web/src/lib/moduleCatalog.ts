@@ -23,8 +23,8 @@ export const MODULE_CATALOG: ModuleMeta[] = [
   {
     id: "javascript-typescript",
     label: "JavaScript & TypeScript",
-    tagline: "Type-safe apps, async control, cleaner abstractions",
-    hue: 183,
+    tagline: "Runtime safety with practical TypeScript patterns",
+    hue: 122,
   },
   {
     id: "backend",
