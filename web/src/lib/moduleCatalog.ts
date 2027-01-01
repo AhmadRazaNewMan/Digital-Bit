@@ -48,7 +48,7 @@ export const MODULE_CATALOG: ModuleMeta[] = [
     id: "dbms",
     label: "Databases",
     tagline: "Queries, indexes, transactions, data correctness",
-    hue: 128,
+    hue: 165,
   },
 ];
 
